@@ -1,0 +1,814 @@
+/* =====================================================
+   WHY CHOOSE US
+   PREMIUM EDITORIAL SECTION
+===================================================== */
+
+.why {
+  position: relative;
+
+  width: 100%;
+  min-height: 1080px;
+
+  padding: 45px 5.5% 45px;
+
+  overflow: hidden;
+
+  background: #111111;
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   TOP BAR
+===================================================== */
+
+.why-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 20px;
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.14);
+}
+
+.why-top-left {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  color:
+    rgba(255, 255, 255, 0.46);
+
+  font-size: 8px;
+
+  letter-spacing: 0.15em;
+}
+
+.why-top-left span:first-child {
+  color:
+    rgba(255, 255, 255, 0.27);
+}
+
+.why-top-right {
+  color:
+    rgba(255, 255, 255, 0.32);
+
+  font-size: 7px;
+
+  letter-spacing: 0.15em;
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.why-heading {
+  display: grid;
+
+  grid-template-columns:
+    1fr 240px;
+
+  align-items: end;
+
+  gap: 60px;
+
+  margin:
+    78px 0 65px;
+}
+
+.why-heading-label {
+  display: block;
+
+  margin-bottom: 23px;
+
+  color:
+    rgba(255, 255, 255, 0.36);
+
+  font-size: 8px;
+
+  letter-spacing: 0.18em;
+}
+
+.why-heading h2 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(
+      68px,
+      7.7vw,
+      125px
+    );
+
+  line-height: 0.82;
+
+  font-weight: 500;
+
+  letter-spacing: -0.08em;
+}
+
+.why-heading h2 span {
+  display: inline-block;
+}
+
+.why-heading h2 span:nth-child(2) {
+  margin-left: 10%;
+}
+
+.why-heading h2 span:nth-child(3) {
+  margin-left: 3%;
+}
+
+
+/* =====================================================
+   COPY
+===================================================== */
+
+.why-copy {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 13px;
+}
+
+.why-copy-number {
+  width: 23px;
+  height: 23px;
+
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.2);
+
+  border-radius: 50%;
+
+  color:
+    rgba(255, 255, 255, 0.5);
+
+  font-size: 6px;
+}
+
+.why-copy p {
+  max-width: 190px;
+
+  margin: 2px 0 0;
+
+  color:
+    rgba(255, 255, 255, 0.46);
+
+  font-size: 9px;
+
+  line-height: 1.75;
+}
+
+
+/* =====================================================
+   VISUAL
+===================================================== */
+
+.why-visual {
+  display: grid;
+
+  grid-template-columns:
+    1fr 190px;
+
+  gap: 40px;
+
+  align-items: end;
+}
+
+
+/* =====================================================
+   IMAGE
+===================================================== */
+
+.why-image {
+  position: relative;
+
+  height: 455px;
+
+  overflow: hidden;
+
+  background: #222;
+}
+
+.why-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  filter:
+    grayscale(100%)
+    contrast(1.08)
+    brightness(0.72);
+
+  transition:
+    transform 1.1s
+    cubic-bezier(
+      0.22,
+      1,
+      0.36,
+      1
+    );
+}
+
+.why-image:hover img {
+  transform: scale(1.045);
+}
+
+.why-image-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.02) 30%,
+      rgba(0, 0, 0, 0.76) 100%
+    );
+}
+
+
+/* =====================================================
+   IMAGE TOP
+===================================================== */
+
+.why-image-top {
+  position: absolute;
+
+  top: 22px;
+  left: 24px;
+  right: 24px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  color:
+    rgba(255, 255, 255, 0.55);
+
+  font-size: 6px;
+
+  letter-spacing: 0.16em;
+}
+
+
+/* =====================================================
+   IMAGE LABEL
+===================================================== */
+
+.why-image-label {
+  position: absolute;
+
+  left: 25px;
+  bottom: 27px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.why-image-label span {
+  color:
+    rgba(255, 255, 255, 0.48);
+
+  font-size: 6px;
+
+  letter-spacing: 0.16em;
+}
+
+.why-image-label strong {
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(
+      31px,
+      3.4vw,
+      51px
+    );
+
+  line-height: 0.88;
+
+  font-weight: 500;
+
+  letter-spacing: -0.07em;
+}
+
+
+/* =====================================================
+   SIDE NOTE
+===================================================== */
+
+.why-side-note {
+  padding-bottom: 20px;
+}
+
+.why-side-note > span {
+  display: block;
+
+  margin-bottom: 14px;
+
+  color:
+    rgba(255, 255, 255, 0.34);
+
+  font-size: 6px;
+
+  letter-spacing: 0.16em;
+}
+
+.why-side-note p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.58);
+
+  font-size: 11px;
+
+  line-height: 1.7;
+}
+
+.why-side-note small {
+  display: block;
+
+  margin-top: 18px;
+
+  color:
+    rgba(255, 255, 255, 0.3);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 11px;
+
+  font-style: italic;
+
+  line-height: 1.5;
+}
+
+
+/* =====================================================
+   FEATURES
+===================================================== */
+
+.why-features {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  margin-top: 55px;
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.13);
+}
+
+.why-feature {
+  min-height: 175px;
+
+  padding:
+    22px 20px 20px;
+
+  border-right:
+    1px solid
+    rgba(255, 255, 255, 0.12);
+}
+
+.why-feature:first-child {
+  padding-left: 0;
+}
+
+.why-feature:last-child {
+  border-right: none;
+}
+
+.why-feature-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 30px;
+}
+
+.why-feature-top > span {
+  color:
+    rgba(255, 255, 255, 0.3);
+
+  font-size: 6px;
+
+  letter-spacing: 0.08em;
+}
+
+.why-check {
+  width: 24px;
+  height: 24px;
+
+  display: grid;
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.16);
+
+  border-radius: 50%;
+
+  color:
+    rgba(255, 255, 255, 0.52);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.why-feature:hover .why-check {
+  background: #ffffff;
+
+  color: #111111;
+}
+
+.why-feature h3 {
+  margin:
+    0 0 10px;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size: 20px;
+
+  line-height: 1;
+
+  font-weight: 500;
+
+  letter-spacing: -0.045em;
+}
+
+.why-feature p {
+  max-width: 190px;
+
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.4);
+
+  font-size: 8px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   BOTTOM
+===================================================== */
+
+.why-bottom {
+  display: grid;
+
+  grid-template-columns:
+    auto 1fr auto auto;
+
+  align-items: center;
+
+  gap: 18px;
+
+  margin-top: 35px;
+
+  color:
+    rgba(255, 255, 255, 0.28);
+
+  font-size: 6px;
+
+  letter-spacing: 0.13em;
+}
+
+.why-bottom div {
+  height: 1px;
+
+  background:
+    rgba(255, 255, 255, 0.12);
+}
+
+.why-bottom a {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  color:
+    rgba(255, 255, 255, 0.68);
+
+  text-decoration: none;
+}
+
+.why-bottom a svg {
+  transition:
+    transform 0.3s ease;
+}
+
+.why-bottom a:hover svg {
+  transform:
+    translate(3px, -3px);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .why-heading {
+    grid-template-columns:
+      1fr 200px;
+
+    gap: 35px;
+  }
+
+  .why-heading h2 {
+    font-size:
+      clamp(
+        56px,
+        7.5vw,
+        90px
+      );
+  }
+
+  .why-visual {
+    grid-template-columns:
+      1fr 155px;
+
+    gap: 25px;
+  }
+
+  .why-image {
+    height: 405px;
+  }
+
+  .why-features {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .why-feature:nth-child(2) {
+    border-right: none;
+  }
+
+  .why-feature:nth-child(3),
+  .why-feature:nth-child(4) {
+    border-top:
+      1px solid
+      rgba(255, 255, 255, 0.12);
+  }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .why {
+    min-height: auto;
+
+    padding:
+      30px 7% 35px;
+  }
+
+  .why-top {
+    padding-bottom: 17px;
+  }
+
+  .why-top-left {
+    font-size: 6px;
+  }
+
+  .why-top-right {
+    display: none;
+  }
+
+
+  /* Heading */
+
+  .why-heading {
+    display: block;
+
+    margin:
+      55px 0 45px;
+  }
+
+  .why-heading-label {
+    margin-bottom: 18px;
+
+    font-size: 6px;
+  }
+
+  .why-heading h2 {
+    font-size:
+      clamp(
+        48px,
+        13vw,
+        70px
+      );
+
+    line-height: 0.87;
+  }
+
+  .why-heading h2 span:nth-child(2) {
+    margin-left: 7%;
+  }
+
+  .why-heading h2 span:nth-child(3) {
+    margin-left: 2%;
+  }
+
+
+  /* Copy */
+
+  .why-copy {
+    width: 72%;
+
+    margin:
+      32px 0 0 auto;
+  }
+
+  .why-copy-number {
+    width: 20px;
+    height: 20px;
+
+    font-size: 5px;
+  }
+
+  .why-copy p {
+    font-size: 8px;
+  }
+
+
+  /* Visual */
+
+  .why-visual {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 23px;
+  }
+
+  .why-image {
+    width: 100%;
+
+    height: 420px;
+  }
+
+  .why-image-top {
+    top: 17px;
+    left: 18px;
+    right: 18px;
+
+    font-size: 5px;
+  }
+
+  .why-image-label {
+    left: 19px;
+    bottom: 20px;
+  }
+
+  .why-image-label span {
+    font-size: 5px;
+  }
+
+  .why-image-label strong {
+    font-size: 39px;
+  }
+
+
+  /* Side note */
+
+  .why-side-note {
+    width: 68%;
+
+    margin-left: auto;
+
+    padding-bottom: 0;
+  }
+
+  .why-side-note > span {
+    font-size: 5px;
+  }
+
+  .why-side-note p {
+    font-size: 9px;
+  }
+
+  .why-side-note small {
+    font-size: 10px;
+  }
+
+
+  /* Features */
+
+  .why-features {
+    grid-template-columns:
+      1fr 1fr;
+
+    margin-top: 45px;
+  }
+
+  .why-feature {
+    min-height: 175px;
+
+    padding:
+      20px 14px;
+  }
+
+  .why-feature:first-child {
+    padding-left: 0;
+  }
+
+  .why-feature:nth-child(2) {
+    padding-right: 0;
+  }
+
+  .why-feature h3 {
+    font-size: 17px;
+  }
+
+  .why-feature p {
+    font-size: 7px;
+  }
+
+
+  /* Bottom */
+
+  .why-bottom {
+    grid-template-columns:
+      auto 1fr auto;
+
+    margin-top: 25px;
+
+    font-size: 5px;
+  }
+
+  .why-bottom span:nth-child(3) {
+    display: none;
+  }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .why-heading h2 {
+    font-size: 45px;
+  }
+
+  .why-image {
+    height: 370px;
+  }
+
+  .why-image-label strong {
+    font-size: 35px;
+  }
+
+  .why-feature {
+    min-height: 165px;
+  }
+
+  .why-feature h3 {
+    font-size: 16px;
+  }
+
+  .why-feature p {
+    font-size: 6px;
+  }
+}

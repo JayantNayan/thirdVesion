@@ -1,0 +1,160 @@
+/* =====================================================
+   TEMPLATE 02
+   GLOBAL ANIMATIONS
+===================================================== */
+
+
+/* =====================================================
+   FADE UP
+===================================================== */
+
+.reveal-up {
+  opacity: 0;
+
+  transform:
+    translateY(35px);
+
+  animation:
+    revealUp 0.8s
+    cubic-bezier(
+      0.22,
+      1,
+      0.36,
+      1
+    )
+    forwards;
+}
+
+
+@keyframes revealUp {
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0);
+  }
+
+}
+
+
+/* =====================================================
+   FADE
+===================================================== */
+
+.reveal-fade {
+  opacity: 0;
+
+  animation:
+    revealFade 0.8s
+    ease
+    forwards;
+}
+
+
+@keyframes revealFade {
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+/* =====================================================
+   IMAGE REVEAL
+===================================================== */
+
+.image-reveal {
+  overflow: hidden;
+}
+
+
+.image-reveal img {
+  transform:
+    scale(1.08);
+
+  transition:
+    transform 1.2s
+    cubic-bezier(
+      0.22,
+      1,
+      0.36,
+      1
+    );
+}
+
+
+.image-reveal:hover img {
+  transform:
+    scale(1);
+}
+
+
+/* =====================================================
+   HORIZONTAL LINE
+===================================================== */
+
+.line-reveal {
+  transform:
+    scaleX(0);
+
+  transform-origin:
+    left;
+
+  animation:
+    lineReveal 1s
+    0.3s
+    ease
+    forwards;
+}
+
+
+@keyframes lineReveal {
+
+  to {
+    transform:
+      scaleX(1);
+  }
+
+}
+
+
+/* =====================================================
+   SIMPLE HOVER
+===================================================== */
+
+.hover-lift {
+  transition:
+    transform var(--transition-normal);
+}
+
+
+.hover-lift:hover {
+  transform:
+    translateY(-5px);
+}
+
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+
+    animation-duration:
+      0.01ms !important;
+
+    animation-iteration-count:
+      1 !important;
+
+    transition-duration:
+      0.01ms !important;
+  }
+
+}

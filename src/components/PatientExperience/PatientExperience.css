@@ -1,0 +1,871 @@
+/* =====================================================
+   PATIENT EXPERIENCE
+===================================================== */
+
+.patient-experience {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 1050px;
+
+  padding:
+    45px 3.2% 35px;
+
+  overflow: hidden;
+
+  background:
+    #f2f0eb;
+
+  color:
+    #111111;
+}
+
+
+/* =====================================================
+   TOP BAR
+===================================================== */
+
+.patient-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding-bottom:
+    22px;
+
+  border-bottom:
+    1px solid
+    rgba(17, 17, 17, 0.13);
+}
+
+
+.patient-top-left {
+  display: flex;
+
+  align-items: center;
+
+  gap:
+    14px;
+
+  color:
+    rgba(17, 17, 17, 0.42);
+
+  font-size:
+    6px;
+
+  letter-spacing:
+    0.08em;
+
+  text-transform:
+    uppercase;
+}
+
+
+.patient-top-left span:first-child {
+  color:
+    rgba(17, 17, 17, 0.25);
+}
+
+
+.patient-top-right {
+  color:
+    rgba(17, 17, 17, 0.3);
+
+  font-size:
+    6px;
+
+  letter-spacing:
+    0.08em;
+
+  text-transform:
+    uppercase;
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.patient-heading {
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr 220px;
+
+  align-items:
+    end;
+
+  gap:
+    60px;
+
+  margin:
+    75px 0 70px;
+}
+
+
+.patient-heading h2 {
+  margin:
+    0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(
+      62px,
+      7vw,
+      112px
+    );
+
+  line-height:
+    0.82;
+
+  font-weight:
+    500;
+
+  letter-spacing:
+    -0.075em;
+}
+
+
+.patient-heading h2 span {
+  display:
+    inline-block;
+}
+
+
+.patient-heading h2 span:nth-child(2) {
+  margin-left:
+    9%;
+}
+
+
+.patient-heading h2 span:nth-child(3) {
+  margin-left:
+    3%;
+}
+
+
+/* =====================================================
+   HEADING COPY
+===================================================== */
+
+.patient-heading-copy {
+  display:
+    flex;
+
+  align-items:
+    flex-start;
+
+  gap:
+    12px;
+}
+
+
+.patient-heading-line {
+  width:
+    24px;
+
+  height:
+    1px;
+
+  margin-top:
+    6px;
+
+  flex-shrink:
+    0;
+
+  background:
+    rgba(17, 17, 17, 0.5);
+}
+
+
+.patient-heading-copy p {
+  max-width:
+    175px;
+
+  margin:
+    0;
+
+  color:
+    rgba(17, 17, 17, 0.48);
+
+  font-size:
+    6px;
+
+  line-height:
+    1.8;
+}
+
+
+/* =====================================================
+   FEATURE
+===================================================== */
+
+.patient-feature {
+  display:
+    grid;
+
+  grid-template-columns:
+    1.4fr 0.6fr;
+
+  gap:
+    35px;
+
+  align-items:
+    stretch;
+}
+
+
+.patient-feature-image {
+  position:
+    relative;
+
+  height:
+    480px;
+
+  overflow:
+    hidden;
+
+  background:
+    #222222;
+}
+
+
+.patient-feature-image img {
+  width:
+    100%;
+
+  height:
+    100%;
+
+  display:
+    block;
+
+  object-fit:
+    cover;
+
+  filter:
+    grayscale(100%)
+    contrast(1.08)
+    brightness(0.78);
+
+  transition:
+    transform 0.9s
+    cubic-bezier(
+      0.22,
+      1,
+      0.36,
+      1
+    );
+}
+
+
+.patient-feature-image:hover img {
+  transform:
+    scale(1.045);
+}
+
+
+.patient-feature-overlay {
+  position:
+    absolute;
+
+  inset:
+    0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.04),
+      rgba(0, 0, 0, 0.72)
+    );
+}
+
+
+.patient-feature-caption {
+  position:
+    absolute;
+
+  left:
+    28px;
+
+  bottom:
+    28px;
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  gap:
+    8px;
+
+  color:
+    #ffffff;
+}
+
+
+.patient-feature-caption span {
+  color:
+    rgba(255, 255, 255, 0.45);
+
+  font-size:
+    5px;
+
+  letter-spacing:
+    0.12em;
+
+  text-transform:
+    uppercase;
+}
+
+
+.patient-feature-caption strong {
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    29px;
+
+  line-height:
+    0.9;
+
+  font-weight:
+    500;
+
+  letter-spacing:
+    -0.06em;
+}
+
+
+/* =====================================================
+   QUOTE
+===================================================== */
+
+.patient-feature-copy {
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  justify-content:
+    flex-end;
+
+  padding:
+    0 5px 25px;
+}
+
+
+.patient-quote-icon {
+  margin-bottom:
+    25px;
+
+  color:
+    rgba(17, 17, 17, 0.25);
+}
+
+
+.patient-quote {
+  max-width:
+    240px;
+
+  margin:
+    0 0 35px;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    21px;
+
+  line-height:
+    1.25;
+
+  font-weight:
+    400;
+
+  letter-spacing:
+    -0.045em;
+}
+
+
+.patient-quote-author {
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  gap:
+    5px;
+
+  padding-top:
+    15px;
+
+  border-top:
+    1px solid
+    rgba(17, 17, 17, 0.14);
+}
+
+
+.patient-quote-author span {
+  color:
+    rgba(17, 17, 17, 0.35);
+
+  font-size:
+    5px;
+
+  letter-spacing:
+    0.1em;
+
+  text-transform:
+    uppercase;
+}
+
+
+.patient-quote-author strong {
+  font-size:
+    7px;
+
+  font-weight:
+    500;
+}
+
+
+/* =====================================================
+   JOURNEY
+===================================================== */
+
+.patient-journey {
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  margin-top:
+    55px;
+
+  border-top:
+    1px solid
+    rgba(17, 17, 17, 0.14);
+}
+
+
+.patient-step {
+  min-height:
+    170px;
+
+  padding:
+    22px 22px 20px;
+
+  border-right:
+    1px solid
+    rgba(17, 17, 17, 0.13);
+}
+
+
+.patient-step:first-child {
+  padding-left:
+    0;
+}
+
+
+.patient-step:last-child {
+  border-right:
+    none;
+}
+
+
+.patient-step-top {
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    space-between;
+
+  margin-bottom:
+    27px;
+
+  color:
+    rgba(17, 17, 17, 0.32);
+
+  font-size:
+    5px;
+}
+
+
+.patient-step-dot {
+  width:
+    7px;
+
+  height:
+    7px;
+
+  border-radius:
+    50%;
+
+  background:
+    #111111;
+}
+
+
+.patient-step h3 {
+  margin:
+    0 0 10px;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    21px;
+
+  line-height:
+    1;
+
+  font-weight:
+    500;
+
+  letter-spacing:
+    -0.05em;
+}
+
+
+.patient-step p {
+  max-width:
+    200px;
+
+  margin:
+    0;
+
+  color:
+    rgba(17, 17, 17, 0.43);
+
+  font-size:
+    6px;
+
+  line-height:
+    1.7;
+}
+
+
+/* =====================================================
+   BOTTOM
+===================================================== */
+
+.patient-bottom {
+  display:
+    grid;
+
+  grid-template-columns:
+    auto 1fr auto auto;
+
+  align-items:
+    center;
+
+  gap:
+    18px;
+
+  margin-top:
+    35px;
+
+  color:
+    rgba(17, 17, 17, 0.32);
+
+  font-size:
+    5px;
+
+  letter-spacing:
+    0.08em;
+
+  text-transform:
+    uppercase;
+}
+
+
+.patient-bottom div {
+  height:
+    1px;
+
+  background:
+    rgba(17, 17, 17, 0.13);
+}
+
+
+.patient-bottom a {
+  display:
+    inline-flex;
+
+  align-items:
+    center;
+
+  gap:
+    5px;
+
+  color:
+    rgba(17, 17, 17, 0.65);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .patient-heading {
+    grid-template-columns:
+      1fr 190px;
+
+    gap:
+      35px;
+  }
+
+
+  .patient-heading h2 {
+    font-size:
+      clamp(
+        52px,
+        7vw,
+        82px
+      );
+  }
+
+
+  .patient-feature-image {
+    height:
+      420px;
+  }
+
+
+  .patient-quote {
+    font-size:
+      18px;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .patient-experience {
+    min-height:
+      auto;
+
+    padding:
+      30px 20px;
+  }
+
+
+  .patient-top {
+    padding-bottom:
+      18px;
+  }
+
+
+  .patient-top-right {
+    display:
+      none;
+  }
+
+
+  .patient-heading {
+    display:
+      block;
+
+    margin:
+      55px 0 50px;
+  }
+
+
+  .patient-heading h2 {
+    font-size:
+      clamp(
+        47px,
+        13vw,
+        68px
+      );
+
+    line-height:
+      0.86;
+  }
+
+
+  .patient-heading h2 span:nth-child(2) {
+    margin-left:
+      7%;
+  }
+
+
+  .patient-heading h2 span:nth-child(3) {
+    margin-left:
+      2%;
+  }
+
+
+  .patient-heading-copy {
+    width:
+      65%;
+
+    margin:
+      35px 0 0 auto;
+  }
+
+
+  .patient-feature {
+    display:
+      flex;
+
+    flex-direction:
+      column;
+
+    gap:
+      30px;
+  }
+
+
+  .patient-feature-image {
+    width:
+      100%;
+
+    height:
+      430px;
+  }
+
+
+  .patient-feature-copy {
+    width:
+      70%;
+
+    margin-left:
+      auto;
+
+    padding:
+      0;
+  }
+
+
+  .patient-quote {
+    font-size:
+      18px;
+  }
+
+
+  .patient-journey {
+    grid-template-columns:
+      1fr 1fr;
+
+    margin-top:
+      50px;
+  }
+
+
+  .patient-step {
+    min-height:
+      160px;
+
+    padding:
+      20px 14px;
+  }
+
+
+  .patient-step:first-child {
+    padding-left:
+      0;
+  }
+
+
+  .patient-step:nth-child(2) {
+    border-right:
+      none;
+  }
+
+
+  .patient-step:nth-child(3) {
+    grid-column:
+      1 / 3;
+
+    border-top:
+      1px solid
+      rgba(17, 17, 17, 0.13);
+
+    border-right:
+      none;
+  }
+
+
+  .patient-bottom {
+    grid-template-columns:
+      auto 1fr auto;
+
+    margin-top:
+      25px;
+  }
+
+
+  .patient-bottom span:nth-child(3) {
+    display:
+      none;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .patient-heading h2 {
+    font-size:
+      43px;
+  }
+
+
+  .patient-feature-image {
+    height:
+      370px;
+  }
+
+
+  .patient-feature-copy {
+    width:
+      78%;
+  }
+
+
+  .patient-quote {
+    font-size:
+      16px;
+  }
+
+
+  .patient-step h3 {
+    font-size:
+      18px;
+  }
+
+}

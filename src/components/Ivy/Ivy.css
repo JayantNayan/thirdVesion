@@ -1,0 +1,617 @@
+/* =====================================================
+   IVY
+===================================================== */
+
+.ivy {
+  width: 100%;
+  background: #111111;
+  color: #f3f0e9;
+  overflow: hidden;
+}
+
+.ivy-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 64px 5.5% 62px;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.ivy-header {
+  display: grid;
+  grid-template-columns: 58% 28%;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 38px;
+}
+
+.ivy-heading > span {
+  display: block;
+  margin-bottom: 14px;
+
+  color: rgba(243, 240, 233, 0.4);
+
+  font-size: 8px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ivy-heading h2 {
+  margin: 0;
+
+  font-family: "Poppins", Arial, sans-serif;
+
+  font-size: clamp(56px, 6.4vw, 88px);
+
+  line-height: 0.86;
+
+  font-weight: 500;
+
+  letter-spacing: -0.08em;
+}
+
+.ivy-heading h2 em {
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-weight: 400;
+  font-style: italic;
+
+  letter-spacing: -0.065em;
+}
+
+.ivy-header-text {
+  max-width: 270px;
+  margin: 0 0 4px;
+
+  color: rgba(243, 240, 233, 0.5);
+
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.ivy-content {
+  display: grid;
+
+  grid-template-columns: 29% 65%;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+
+/* =====================================================
+   INFO
+===================================================== */
+
+.ivy-info {
+  max-width: 320px;
+}
+
+.ivy-online {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 6px 10px;
+
+  border: 1px solid
+    rgba(243, 240, 233, 0.16);
+
+  border-radius: 50px;
+
+  color: rgba(243, 240, 233, 0.55);
+
+  font-size: 7px;
+
+  letter-spacing: 0.06em;
+}
+
+.ivy-online span {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #f3f0e9;
+}
+
+.ivy-info-title {
+  margin: 21px 0 11px;
+
+  color: #f3f0e9;
+
+  font-family: "Poppins", Arial, sans-serif;
+
+  font-size: 18px;
+
+  line-height: 1.35;
+
+  font-weight: 500;
+
+  letter-spacing: -0.035em;
+}
+
+.ivy-info-description {
+  max-width: 280px;
+
+  margin: 0;
+
+  color: rgba(243, 240, 233, 0.43);
+
+  font-size: 10px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   INFO LIST
+===================================================== */
+
+.ivy-info-list {
+  margin-top: 22px;
+
+  border-top: 1px solid
+    rgba(243, 240, 233, 0.13);
+}
+
+.ivy-info-list div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 11px 0;
+
+  border-bottom: 1px solid
+    rgba(243, 240, 233, 0.13);
+
+  color: rgba(243, 240, 233, 0.52);
+
+  font-size: 8px;
+}
+
+.ivy-info-list svg {
+  color: rgba(243, 240, 233, 0.6);
+}
+
+
+/* =====================================================
+   CHAT
+===================================================== */
+
+.ivy-chat {
+  width: 100%;
+  max-width: 680px;
+  margin-left: auto;
+
+  overflow: hidden;
+
+  border-radius: 5px;
+
+  background: #f5f2eb;
+
+  color: #111111;
+
+  box-shadow:
+    0 20px 55px rgba(0, 0, 0, 0.24);
+}
+
+
+/* =====================================================
+   CHAT HEADER
+===================================================== */
+
+.ivy-chat-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 14px 17px;
+
+  border-bottom: 1px solid
+    rgba(17, 17, 17, 0.1);
+}
+
+.ivy-chat-brand {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+}
+
+.ivy-avatar {
+  width: 28px;
+  height: 28px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #111111;
+
+  color: #ffffff;
+}
+
+.ivy-chat-brand div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.ivy-chat-brand strong {
+  font-size: 8px;
+  font-weight: 600;
+}
+
+.ivy-chat-brand span {
+  color: rgba(17, 17, 17, 0.38);
+  font-size: 6px;
+}
+
+.ivy-chat-status {
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  color: rgba(17, 17, 17, 0.4);
+
+  font-size: 6px;
+}
+
+.ivy-chat-status span {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #111111;
+}
+
+
+/* =====================================================
+   CHAT BODY
+===================================================== */
+
+.ivy-chat-body {
+  padding: 22px 22px 10px;
+}
+
+.ivy-message {
+  display: flex;
+
+  gap: 7px;
+
+  margin-bottom: 14px;
+}
+
+.ivy-ai {
+  margin-right: 12%;
+}
+
+.ivy-user {
+  justify-content: flex-end;
+
+  margin-left: 20%;
+}
+
+.ivy-message-avatar {
+  width: 21px;
+  height: 21px;
+
+  display: grid;
+
+  place-items: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #111111;
+
+  color: #ffffff;
+}
+
+.ivy-message-content {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.ivy-user .ivy-message-content {
+  align-items: flex-end;
+}
+
+.ivy-message-content > span {
+  color: rgba(17, 17, 17, 0.3);
+
+  font-size: 5px;
+}
+
+.ivy-message-content p {
+  max-width: 330px;
+
+  margin: 0;
+
+  padding: 9px 11px;
+
+  border-radius:
+    2px 9px 9px 9px;
+
+  background: #ffffff;
+
+  color: rgba(17, 17, 17, 0.7);
+
+  font-size: 7px;
+
+  line-height: 1.5;
+}
+
+.ivy-user .ivy-message-content p {
+  border-radius:
+    9px 2px 9px 9px;
+
+  background: #111111;
+
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   OPTIONS
+===================================================== */
+
+.ivy-options {
+  display: flex;
+
+  gap: 6px;
+
+  margin: 0 0 5px 28px;
+}
+
+.ivy-options button {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 7px 10px;
+
+  border: 1px solid
+    rgba(17, 17, 17, 0.15);
+
+  border-radius: 50px;
+
+  background: transparent;
+
+  color: rgba(17, 17, 17, 0.6);
+
+  font-size: 5px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.ivy-options button:hover {
+  background: #111111;
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.ivy-input {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin: 0 12px 12px;
+
+  padding: 6px 6px 6px 11px;
+
+  border: 1px solid
+    rgba(17, 17, 17, 0.1);
+
+  border-radius: 50px;
+
+  background: #ffffff;
+}
+
+.ivy-input span {
+  color: rgba(17, 17, 17, 0.26);
+
+  font-size: 5px;
+}
+
+.ivy-input button {
+  width: 24px;
+  height: 24px;
+
+  display: grid;
+
+  place-items: center;
+
+  border: 0;
+
+  border-radius: 50%;
+
+  background: #111111;
+
+  color: #ffffff;
+
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .ivy-container {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .ivy-header {
+    grid-template-columns: 55% 32%;
+  }
+
+  .ivy-content {
+    grid-template-columns: 31% 64%;
+  }
+
+  .ivy-heading h2 {
+    font-size: clamp(52px, 7vw, 78px);
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .ivy-container {
+    padding: 48px 7% 45px;
+  }
+
+  .ivy-header {
+    display: block;
+
+    margin-bottom: 28px;
+  }
+
+  .ivy-heading > span {
+    margin-bottom: 12px;
+
+    font-size: 6px;
+  }
+
+  .ivy-heading h2 {
+    font-size: clamp(47px, 14vw, 66px);
+  }
+
+  .ivy-header-text {
+    max-width: 280px;
+
+    margin:
+      18px 0 0 auto;
+
+    font-size: 8px;
+  }
+
+
+  /* Content */
+
+  .ivy-content {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 25px;
+  }
+
+  .ivy-info {
+    max-width: 330px;
+  }
+
+  .ivy-info-title {
+    font-size: 15px;
+  }
+
+  .ivy-info-description {
+    font-size: 9px;
+  }
+
+
+  /* Chat */
+
+  .ivy-chat {
+    max-width: none;
+  }
+
+  .ivy-chat-header {
+    padding: 12px 14px;
+  }
+
+  .ivy-chat-body {
+    padding: 17px 15px 9px;
+  }
+
+  .ivy-message p {
+    font-size: 6px;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .ivy-container {
+    padding-top: 43px;
+    padding-bottom: 40px;
+  }
+
+  .ivy-heading h2 {
+    font-size: 45px;
+  }
+
+  .ivy-info-title {
+    font-size: 14px;
+  }
+
+  .ivy-chat-body {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .ivy-message p {
+    font-size: 5.7px;
+  }
+
+}

@@ -1,0 +1,734 @@
+/* =====================================================
+   APPROACH
+===================================================== */
+
+.approach {
+  width: 100%;
+  background: #f3f0e9;
+  color: #111;
+  overflow: hidden;
+
+  padding: 30px 5.5% 72px;
+}
+
+
+/* =====================================================
+   TOP BAR
+===================================================== */
+
+.approach-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 14px;
+
+  border-bottom: 1px solid rgba(17, 17, 17, 0.12);
+}
+
+.approach-top-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: rgba(17, 17, 17, 0.48);
+
+  font-size: 7px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.approach-top-left span:first-child {
+  color: rgba(17, 17, 17, 0.28);
+}
+
+.approach-top-right {
+  color: rgba(17, 17, 17, 0.32);
+
+  font-size: 6px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.approach-intro {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr) 310px;
+
+  align-items: end;
+
+  gap: 70px;
+
+  margin-top: 48px;
+  margin-bottom: 36px;
+}
+
+.approach-eyebrow {
+  display: block;
+
+  margin-bottom: 13px;
+
+  color: rgba(17, 17, 17, 0.38);
+
+  font-size: 7px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.approach-title-wrap h2 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(52px, 6vw, 82px);
+
+  line-height: 0.9;
+
+  font-weight: 500;
+
+  letter-spacing: -0.075em;
+}
+
+.approach-title-wrap h2 em {
+  display: inline-block;
+
+  margin-left: 7%;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-weight: 400;
+
+  font-style: italic;
+
+  letter-spacing: -0.055em;
+}
+
+
+/* =====================================================
+   SHORT COPY
+===================================================== */
+
+.approach-short-copy {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  padding-bottom: 3px;
+}
+
+.approach-short-copy > span {
+  padding-top: 3px;
+
+  color: rgba(17, 17, 17, 0.28);
+
+  font-size: 7px;
+}
+
+.approach-short-copy p {
+  max-width: 285px;
+
+  margin: 0;
+
+  color: rgba(17, 17, 17, 0.52);
+
+  font-size: 10px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   FEATURE IMAGE
+===================================================== */
+
+.approach-visual {
+  position: relative;
+
+  width: 100%;
+
+  height: 445px;
+
+  overflow: hidden;
+
+  background: #d7d3ca;
+
+  border-radius: 2px;
+}
+
+.approach-visual img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  object-position: center 42%;
+
+  filter:
+    grayscale(100%)
+    contrast(1.04)
+    brightness(0.9);
+
+  transition:
+    transform 1s
+    cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.approach-visual:hover img {
+  transform: scale(1.025);
+}
+
+
+/* =====================================================
+   IMAGE OVERLAY
+===================================================== */
+
+.approach-visual-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.04) 0%,
+      transparent 48%,
+      rgba(0, 0, 0, 0.58) 100%
+    );
+}
+
+
+/* =====================================================
+   IMAGE TOP
+===================================================== */
+
+.approach-visual-top {
+  position: absolute;
+
+  top: 18px;
+
+  left: 20px;
+  right: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 6px;
+
+  letter-spacing: 0.13em;
+
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   IMAGE BOTTOM
+===================================================== */
+
+.approach-visual-bottom {
+  position: absolute;
+
+  left: 22px;
+  right: 22px;
+  bottom: 20px;
+
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  gap: 30px;
+}
+
+.approach-visual-bottom > span {
+  color: rgba(255, 255, 255, 0.68);
+
+  font-size: 6px;
+
+  letter-spacing: 0.13em;
+
+  text-transform: uppercase;
+}
+
+.approach-visual-bottom strong {
+  color: #fff;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(23px, 2.5vw, 36px);
+
+  line-height: 0.94;
+
+  font-weight: 500;
+
+  letter-spacing: -0.06em;
+
+  text-align: right;
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.approach-description {
+  display: grid;
+
+  grid-template-columns: 22px minmax(0, 430px);
+
+  gap: 12px;
+
+  width: auto;
+
+  margin-top: 30px;
+
+  margin-left: 7%;
+}
+
+.approach-description-number {
+  padding-top: 3px;
+
+  color: rgba(17, 17, 17, 0.28);
+
+  font-size: 7px;
+}
+
+.approach-description p {
+  max-width: 430px;
+
+  margin: 0;
+
+  color: rgba(17, 17, 17, 0.58);
+
+  font-size: 10px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   LINK
+===================================================== */
+
+.approach-link {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-top: 16px;
+
+  color: #111;
+
+  text-decoration: none;
+
+  font-size: 7px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.approach-link span {
+  width: 27px;
+  height: 27px;
+
+  display: grid;
+
+  place-items: center;
+
+  border: 1px solid
+    rgba(17, 17, 17, 0.2);
+
+  border-radius: 50%;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.approach-link:hover span {
+  background: #111;
+
+  color: #fff;
+
+  transform: translate(2px, -2px);
+}
+
+
+/* =====================================================
+   PRINCIPLES
+===================================================== */
+
+.approach-principles {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  margin-top: 38px;
+
+  border-top:
+    1px solid rgba(17, 17, 17, 0.12);
+
+  border-bottom:
+    1px solid rgba(17, 17, 17, 0.12);
+}
+
+.approach-principle {
+  display: grid;
+
+  grid-template-columns: 22px minmax(0, 1fr);
+
+  gap: 9px;
+
+  padding: 18px 20px 18px 0;
+}
+
+.approach-principle + .approach-principle {
+  padding-left: 20px;
+
+  border-left:
+    1px solid rgba(17, 17, 17, 0.1);
+}
+
+.approach-principle-number {
+  padding-top: 3px;
+
+  color: rgba(17, 17, 17, 0.27);
+
+  font-size: 6px;
+}
+
+.approach-principle h3 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size: 13px;
+
+  line-height: 1.15;
+
+  font-weight: 500;
+
+  letter-spacing: -0.035em;
+}
+
+.approach-principle p {
+  max-width: 205px;
+
+  margin: 6px 0 0;
+
+  color: rgba(17, 17, 17, 0.42);
+
+  font-size: 8px;
+
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1050px) {
+
+  .approach {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .approach-intro {
+    grid-template-columns:
+      minmax(0, 1fr) 270px;
+
+    gap: 45px;
+
+    margin-top: 42px;
+  }
+
+  .approach-title-wrap h2 {
+    font-size:
+      clamp(48px, 6.7vw, 76px);
+  }
+
+  .approach-visual {
+    height: 400px;
+  }
+
+  .approach-description {
+    margin-left: 5%;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .approach {
+    padding: 50px 7% 50px;
+  }
+
+
+  /* TOP */
+
+  .approach-top {
+    padding-bottom: 13px;
+  }
+
+  .approach-top-left {
+    gap: 9px;
+
+    font-size: 6px;
+  }
+
+  .approach-top-right {
+    display: none;
+  }
+
+
+  /* INTRO */
+
+  .approach-intro {
+    display: block;
+
+    margin-top: 34px;
+
+    margin-bottom: 27px;
+  }
+
+  .approach-eyebrow {
+    margin-bottom: 12px;
+
+    font-size: 6px;
+  }
+
+  .approach-title-wrap h2 {
+    font-size:
+      clamp(43px, 12vw, 61px);
+
+    line-height: 0.9;
+  }
+
+  .approach-title-wrap h2 em {
+    margin-left: 5%;
+  }
+
+  .approach-short-copy {
+    margin-top: 19px;
+
+    margin-left: 5%;
+  }
+
+  .approach-short-copy p {
+    max-width: 275px;
+
+    font-size: 8px;
+
+    line-height: 1.65;
+  }
+
+  .approach-short-copy > span {
+    font-size: 6px;
+  }
+
+
+  /* IMAGE */
+
+  .approach-visual {
+    height: 315px;
+
+    border-radius: 2px;
+  }
+
+  .approach-visual-top {
+    top: 13px;
+
+    left: 13px;
+    right: 13px;
+
+    font-size: 5px;
+  }
+
+  .approach-visual-bottom {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+
+    gap: 15px;
+  }
+
+  .approach-visual-bottom > span {
+    font-size: 5px;
+  }
+
+  .approach-visual-bottom strong {
+    font-size: 23px;
+  }
+
+
+  /* DESCRIPTION */
+
+  .approach-description {
+    grid-template-columns: 18px minmax(0, 1fr);
+
+    width: 92%;
+
+    margin-top: 22px;
+
+    margin-left: 4%;
+
+    gap: 8px;
+  }
+
+  .approach-description-number {
+    font-size: 6px;
+  }
+
+  .approach-description p {
+    max-width: 100%;
+
+    font-size: 8px;
+
+    line-height: 1.65;
+  }
+
+  .approach-link {
+    margin-top: 14px;
+
+    font-size: 6px;
+  }
+
+  .approach-link span {
+    width: 25px;
+    height: 25px;
+  }
+
+
+  /* PRINCIPLES */
+
+  .approach-principles {
+    display: block;
+
+    margin-top: 28px;
+  }
+
+  .approach-principle {
+    grid-template-columns:
+      22px minmax(0, 1fr);
+
+    padding: 14px 0;
+  }
+
+  .approach-principle + .approach-principle {
+    padding-left: 0;
+
+    border-left: none;
+
+    border-top:
+      1px solid rgba(17, 17, 17, 0.1);
+  }
+
+  .approach-principle-number {
+    font-size: 6px;
+  }
+
+  .approach-principle h3 {
+    font-size: 12px;
+  }
+
+  .approach-principle p {
+    max-width: 90%;
+
+    margin-top: 5px;
+
+    font-size: 7px;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .approach {
+    padding-top: 44px;
+
+    padding-bottom: 44px;
+  }
+
+  .approach-intro {
+    margin-top: 31px;
+
+    margin-bottom: 23px;
+  }
+
+  .approach-title-wrap h2 {
+    font-size: 40px;
+  }
+
+  .approach-short-copy {
+    margin-top: 17px;
+  }
+
+  .approach-short-copy p {
+    font-size: 8px;
+  }
+
+  .approach-visual {
+    height: 275px;
+  }
+
+  .approach-visual-bottom strong {
+    font-size: 20px;
+  }
+
+  .approach-description {
+    margin-top: 19px;
+  }
+
+  .approach-principles {
+    margin-top: 25px;
+  }
+
+}

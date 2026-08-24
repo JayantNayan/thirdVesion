@@ -1,0 +1,544 @@
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  z-index: 1000;
+
+  width: 100%;
+
+  height: 72px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 5.5%;
+
+  background:
+    rgba(17, 17, 17, 0.88);
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.navbar-logo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  flex-shrink: 0;
+}
+
+.navbar-logo-mark {
+  width: 29px;
+  height: 29px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.45);
+
+  border-radius: 50%;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 16px;
+
+  line-height: 1;
+}
+
+.navbar-logo-text {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.navbar-logo-text strong {
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  line-height: 1;
+
+  font-weight: 500;
+
+  letter-spacing: 0.08em;
+}
+
+.navbar-logo-text small {
+  color:
+    rgba(255, 255, 255, 0.42);
+
+  font-size: 5px;
+
+  line-height: 1;
+
+  letter-spacing: 0.16em;
+}
+
+
+/* =====================================================
+   DESKTOP LINKS
+===================================================== */
+
+.navbar-links {
+  display: flex;
+
+  align-items: center;
+
+  gap: 29px;
+
+  margin-left: auto;
+
+  margin-right: 38px;
+}
+
+.navbar-link {
+  position: relative;
+
+  color:
+    rgba(255, 255, 255, 0.52);
+
+  text-decoration: none;
+
+  font-size: 12px;
+
+  font-weight: 400;
+
+  transition:
+    color 0.25s ease;
+}
+
+.navbar-link::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -7px;
+
+  width: 0;
+  height: 1px;
+
+  background: #ffffff;
+
+  transition:
+    width 0.25s ease;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+  color: #ffffff;
+}
+
+.navbar-link:hover::after,
+.navbar-link.active::after {
+  width: 100%;
+}
+
+
+/* =====================================================
+   BOOK BUTTON
+===================================================== */
+
+.navbar-book {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  min-width: 122px;
+
+  height: 38px;
+
+  padding: 0 13px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.2);
+
+  border-radius: 2px;
+
+  background: #f3f0e9;
+
+  color: #111111;
+
+  text-decoration: none;
+
+  font-size: 7px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.04em;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.navbar-book:hover {
+  background: #ffffff;
+
+  transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   MOBILE BUTTON
+===================================================== */
+
+.navbar-menu-button {
+  display: none;
+
+  width: 38px;
+  height: 38px;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.18);
+
+  border-radius: 2px;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+.navbar-mobile {
+  position: fixed;
+
+  top: 72px;
+  left: 0;
+
+  width: 100%;
+
+  max-height: 0;
+
+  overflow: hidden;
+
+  background: #111111;
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition:
+    max-height 0.45s
+      cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.navbar-mobile.open {
+  max-height: 520px;
+
+  opacity: 1;
+
+  visibility: visible;
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.1);
+}
+
+.navbar-mobile-inner {
+  padding:
+    25px 7% 28px;
+}
+
+.navbar-mobile-label {
+  display: block;
+
+  margin-bottom: 17px;
+
+  color:
+    rgba(255, 255, 255, 0.3);
+
+  font-size: 6px;
+
+  letter-spacing: 0.15em;
+
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   MOBILE LINKS
+===================================================== */
+
+.navbar-mobile-links {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.mobile-link {
+  display: grid;
+
+  grid-template-columns:
+    30px 1fr 18px;
+
+  align-items: center;
+
+  gap: 10px;
+
+  min-height: 50px;
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.09);
+
+  color:
+    rgba(255, 255, 255, 0.55);
+
+  text-decoration: none;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size: 15px;
+
+  font-weight: 400;
+
+  letter-spacing: -0.02em;
+
+  transition:
+    color 0.25s ease;
+}
+
+.mobile-link:last-child {
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.09);
+}
+
+.mobile-link:hover,
+.mobile-link.active {
+  color: #ffffff;
+}
+
+.mobile-link-number {
+  color:
+    rgba(255, 255, 255, 0.25);
+
+  font-size: 6px;
+
+  letter-spacing: 0.1em;
+}
+
+.mobile-link svg {
+  opacity: 0.35;
+
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.mobile-link:hover svg,
+.mobile-link.active svg {
+  opacity: 1;
+
+  transform:
+    translate(2px, -2px);
+}
+
+
+/* =====================================================
+   MOBILE BOOK
+===================================================== */
+
+.navbar-mobile-book {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  height: 48px;
+
+  margin-top: 20px;
+
+  padding: 0 15px;
+
+  background: #f3f0e9;
+
+  color: #111111;
+
+  text-decoration: none;
+
+  font-size: 7px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.05em;
+}
+
+.navbar-mobile-book svg:last-child {
+  transition:
+    transform 0.25s ease;
+}
+
+.navbar-mobile-book:hover svg:last-child {
+  transform:
+    translate(2px, -2px);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar-links {
+    gap: 20px;
+
+    margin-right: 22px;
+  }
+
+  .navbar-link {
+    font-size: 7px;
+  }
+
+  .navbar-book {
+    min-width: 108px;
+
+    padding: 0 10px;
+
+    font-size: 6px;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 760px) {
+
+  .navbar {
+    height: 64px;
+
+    padding: 0 6%;
+  }
+
+  .navbar-links,
+  .navbar-book {
+    display: none;
+  }
+
+  .navbar-menu-button {
+    display: flex;
+  }
+
+  .navbar-mobile {
+    top: 64px;
+  }
+
+  .navbar-logo-mark {
+    width: 27px;
+    height: 27px;
+
+    font-size: 15px;
+  }
+
+  .navbar-logo-text strong {
+    font-size: 9px;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .navbar {
+    padding:
+      0 5.5%;
+  }
+
+  .navbar-logo {
+    gap: 8px;
+  }
+
+  .navbar-logo-mark {
+    width: 25px;
+    height: 25px;
+
+    font-size: 14px;
+  }
+
+  .navbar-logo-text strong {
+    font-size: 8px;
+  }
+
+  .navbar-logo-text small {
+    font-size: 4px;
+  }
+
+  .navbar-menu-button {
+    width: 35px;
+    height: 35px;
+  }
+
+}

@@ -1,0 +1,1030 @@
+.cosmetic-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f2f0eb;
+  color: #111111;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.cosmetic-page-hero {
+  position: relative;
+  height: 92vh;
+  min-height: 650px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+.cosmetic-page-hero-image {
+  position: absolute;
+  inset: 0;
+}
+
+.cosmetic-page-hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.cosmetic-page-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.64),
+      rgba(0, 0, 0, 0.08)
+    );
+}
+
+.cosmetic-page-hero-content {
+  position: absolute;
+  left: 5%;
+  bottom: 18%;
+  z-index: 2;
+}
+
+.cosmetic-page-kicker {
+  display: block;
+
+  margin-bottom: 25px;
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 8px;
+
+  letter-spacing: 0.14em;
+
+  text-transform: uppercase;
+}
+
+.cosmetic-page-hero-content h1 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(68px, 9.5vw, 145px);
+
+  line-height: 0.77;
+
+  font-weight: 500;
+
+  letter-spacing: -0.09em;
+}
+
+.cosmetic-page-hero-content h1 span {
+  display: inline-block;
+
+  margin-left: 11%;
+}
+
+.cosmetic-page-hero-bottom {
+  position: absolute;
+
+  left: 3.2%;
+  right: 3.2%;
+  bottom: 30px;
+
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    auto 1fr auto;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding-top: 17px;
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.25);
+
+  color:
+    rgba(255, 255, 255, 0.5);
+
+  font-size: 6px;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.cosmetic-page-hero-bottom span:nth-child(2) {
+  justify-self: center;
+}
+
+.cosmetic-page-hero-bottom a {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color:
+    rgba(255, 255, 255, 0.8);
+
+  text-decoration: none;
+}
+
+
+/* =====================================================
+   LABEL
+===================================================== */
+
+.cosmetic-page-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding-bottom: 20px;
+
+  border-bottom:
+    1px solid
+    rgba(17, 17, 17, 0.13);
+
+  color:
+    rgba(17, 17, 17, 0.38);
+
+  font-size: 6px;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.cosmetic-page-intro {
+  padding:
+    110px 3.2% 120px;
+}
+
+.cosmetic-page-intro-grid {
+  display: grid;
+
+  grid-template-columns:
+    1.35fr 0.65fr;
+
+  gap: 80px;
+
+  margin-top: 70px;
+}
+
+.cosmetic-page-intro-grid h2 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(55px, 7vw, 105px);
+
+  line-height: 0.83;
+
+  font-weight: 500;
+
+  letter-spacing: -0.075em;
+}
+
+.cosmetic-page-intro-grid h2 span {
+  display: inline-block;
+
+  margin-left: 11%;
+}
+
+.cosmetic-page-intro-copy {
+  padding-top: 8px;
+}
+
+.cosmetic-page-intro-copy p {
+  max-width: 310px;
+
+  margin:
+    0 0 20px;
+
+  color:
+    rgba(17, 17, 17, 0.5);
+
+  font-size: 10px;
+
+  line-height: 1.8;
+}
+
+.cosmetic-page-note {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-top: 30px;
+
+  color:
+    rgba(17, 17, 17, 0.42);
+
+  font-size: 6px;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   FEATURE
+===================================================== */
+
+.cosmetic-page-feature {
+  position: relative;
+
+  min-height: 680px;
+
+  overflow: hidden;
+
+  color: #ffffff;
+}
+
+.cosmetic-page-feature-image {
+  position: absolute;
+
+  inset: 0;
+}
+
+.cosmetic-page-feature-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  filter: grayscale(100%);
+}
+
+.cosmetic-page-feature-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.72),
+      rgba(0, 0, 0, 0.1)
+    );
+}
+
+.cosmetic-page-feature-content {
+  position: relative;
+
+  z-index: 2;
+
+  width: 55%;
+
+  padding:
+    100px 0 100px 6%;
+}
+
+.cosmetic-page-feature-content > span {
+  color:
+    rgba(255, 255, 255, 0.52);
+
+  font-size: 6px;
+
+  letter-spacing: 0.12em;
+
+  text-transform: uppercase;
+}
+
+.cosmetic-page-feature-content h2 {
+  margin:
+    45px 0 35px;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(60px, 7vw, 105px);
+
+  line-height: 0.8;
+
+  font-weight: 500;
+
+  letter-spacing: -0.08em;
+}
+
+.cosmetic-page-feature-content h2 em {
+  display: inline-block;
+
+  margin-left: 13%;
+
+  font-family: Georgia, serif;
+
+  font-weight: 400;
+}
+
+.cosmetic-page-feature-content p {
+  max-width: 330px;
+
+  color:
+    rgba(255, 255, 255, 0.48);
+
+  font-size: 8px;
+
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   TREATMENTS
+===================================================== */
+
+.cosmetic-page-treatments {
+  padding:
+    80px 3.2% 120px;
+
+  background: #e8e5de;
+}
+
+.cosmetic-page-treatment-list {
+  margin-top: 55px;
+}
+
+.cosmetic-page-treatment {
+  display: grid;
+
+  grid-template-columns:
+    0.85fr 1.15fr;
+
+  min-height: 510px;
+
+  border-top:
+    1px solid
+    rgba(17, 17, 17, 0.14);
+}
+
+.cosmetic-page-treatment:last-child {
+  border-bottom:
+    1px solid
+    rgba(17, 17, 17, 0.14);
+}
+
+.cosmetic-page-treatment-image {
+  position: relative;
+
+  min-height: 510px;
+
+  overflow: hidden;
+}
+
+.cosmetic-page-treatment-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  filter: grayscale(100%);
+
+  transition:
+    transform 0.8s
+    cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cosmetic-page-treatment:hover
+.cosmetic-page-treatment-image img {
+  transform: scale(1.035);
+}
+
+.cosmetic-page-treatment-image > span {
+  position: absolute;
+
+  left: 20px;
+  top: 20px;
+
+  width: 32px;
+  height: 32px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.35);
+
+  border-radius: 50%;
+
+  background:
+    rgba(0, 0, 0, 0.15);
+
+  color:
+    rgba(255, 255, 255, 0.75);
+
+  font-size: 5px;
+
+  backdrop-filter: blur(7px);
+}
+
+
+/* =====================================================
+   TREATMENT CONTENT
+===================================================== */
+
+.cosmetic-page-treatment-content {
+  display: flex;
+
+  flex-direction: column;
+
+  padding:
+    55px 6%;
+}
+
+.cosmetic-page-treatment-heading {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+}
+
+.cosmetic-page-treatment-heading h3,
+.cosmetic-page-treatment-heading h4 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(45px, 5vw, 75px);
+
+  line-height: 0.82;
+
+  font-weight: 500;
+
+  letter-spacing: -0.075em;
+}
+
+.cosmetic-page-treatment-heading h4 {
+  margin-left: 10%;
+
+  color:
+    rgba(17, 17, 17, 0.32);
+}
+
+.cosmetic-page-treatment-heading > span {
+  color:
+    rgba(17, 17, 17, 0.28);
+
+  font-size: 6px;
+}
+
+.cosmetic-page-treatment-content > p {
+  max-width: 430px;
+
+  margin:
+    40px 0 35px;
+
+  color:
+    rgba(17, 17, 17, 0.48);
+
+  font-size: 8px;
+
+  line-height: 1.85;
+}
+
+
+/* =====================================================
+   FEATURES
+===================================================== */
+
+.cosmetic-page-features {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  max-width: 480px;
+}
+
+.cosmetic-page-features div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 12px 0;
+
+  border-top:
+    1px solid
+    rgba(17, 17, 17, 0.12);
+
+  color:
+    rgba(17, 17, 17, 0.58);
+
+  font-size: 6px;
+}
+
+.cosmetic-page-features svg {
+  color:
+    rgba(17, 17, 17, 0.4);
+}
+
+
+/* =====================================================
+   TREATMENT LINK
+===================================================== */
+
+.cosmetic-page-treatment-link {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  width: fit-content;
+
+  margin-top: auto;
+
+  padding-top: 30px;
+
+  color:
+    rgba(17, 17, 17, 0.65);
+
+  font-size: 6px;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+
+  text-decoration: none;
+}
+
+.cosmetic-page-treatment-link > span:last-child {
+  width: 28px;
+  height: 28px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(17, 17, 17, 0.18);
+
+  border-radius: 50%;
+
+  transition:
+    transform 0.3s ease;
+}
+
+.cosmetic-page-treatment-link:hover
+> span:last-child {
+  transform: rotate(45deg);
+}
+
+
+/* =====================================================
+   PROCESS
+===================================================== */
+
+.cosmetic-page-process {
+  padding:
+    100px 3.2% 120px;
+}
+
+.cosmetic-page-process-grid {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 100px;
+
+  margin-top: 70px;
+}
+
+.cosmetic-page-process-title h2 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(55px, 6.5vw, 100px);
+
+  line-height: 0.8;
+
+  font-weight: 500;
+
+  letter-spacing: -0.08em;
+}
+
+.cosmetic-page-process-title h2 span {
+  margin-left: 12%;
+}
+
+.cosmetic-page-steps {
+  border-top:
+    1px solid
+    rgba(17, 17, 17, 0.14);
+}
+
+.cosmetic-page-step {
+  display: grid;
+
+  grid-template-columns:
+    45px 1fr;
+
+  gap: 20px;
+
+  padding:
+    24px 0;
+
+  border-bottom:
+    1px solid
+    rgba(17, 17, 17, 0.14);
+}
+
+.cosmetic-page-step > span {
+  color:
+    rgba(17, 17, 17, 0.28);
+
+  font-size: 6px;
+}
+
+.cosmetic-page-step h3 {
+  margin:
+    0 0 10px;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size: 18px;
+
+  font-weight: 500;
+
+  letter-spacing: -0.03em;
+}
+
+.cosmetic-page-step p {
+  max-width: 310px;
+
+  margin: 0;
+
+  color:
+    rgba(17, 17, 17, 0.45);
+
+  font-size: 7px;
+
+  line-height: 1.75;
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.cosmetic-page-cta {
+  min-height: 600px;
+
+  padding:
+    90px 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  background: #111111;
+
+  color: #ffffff;
+}
+
+.cosmetic-page-cta > span {
+  color:
+    rgba(255, 255, 255, 0.3);
+
+  font-size: 6px;
+
+  letter-spacing: 0.12em;
+
+  text-transform: uppercase;
+}
+
+.cosmetic-page-cta h2 {
+  margin:
+    35px 0 45px;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(60px, 8vw, 120px);
+
+  line-height: 0.8;
+
+  font-weight: 500;
+
+  letter-spacing: -0.085em;
+}
+
+.cosmetic-page-cta h2 span {
+  margin-left: 12%;
+
+  color:
+    rgba(255, 255, 255, 0.32);
+}
+
+.cosmetic-page-cta > a {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding:
+    8px 8px 8px 16px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.2);
+
+  border-radius: 50px;
+
+  color:
+    rgba(255, 255, 255, 0.7);
+
+  text-decoration: none;
+
+  font-size: 6px;
+
+  letter-spacing: 0.07em;
+
+  text-transform: uppercase;
+}
+
+.cosmetic-page-cta > a span {
+  width: 30px;
+  height: 30px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  color: #111111;
+
+  transition:
+    transform 0.3s ease;
+}
+
+.cosmetic-page-cta > a:hover
+span {
+  transform: rotate(45deg);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .cosmetic-page-intro-grid {
+    gap: 45px;
+  }
+
+  .cosmetic-page-treatment {
+    grid-template-columns:
+      0.75fr 1.25fr;
+  }
+
+  .cosmetic-page-process-grid {
+    gap: 50px;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .cosmetic-page-hero {
+    height: 85vh;
+    min-height: 600px;
+  }
+
+  .cosmetic-page-hero-content {
+    left: 20px;
+    bottom: 20%;
+  }
+
+  .cosmetic-page-hero-content h1 {
+    font-size:
+      clamp(56px, 15vw, 82px);
+  }
+
+  .cosmetic-page-hero-bottom {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .cosmetic-page-hero-bottom
+  span:nth-child(2) {
+    display: none;
+  }
+
+
+  .cosmetic-page-intro {
+    padding:
+      70px 20px 85px;
+  }
+
+  .cosmetic-page-intro-grid {
+    display: block;
+
+    margin-top: 50px;
+  }
+
+  .cosmetic-page-intro-grid h2 {
+    font-size:
+      clamp(48px, 13vw, 68px);
+  }
+
+  .cosmetic-page-intro-copy {
+    width: 76%;
+
+    margin:
+      45px 0 0 auto;
+  }
+
+  .cosmetic-page-intro-copy p {
+    font-size: 8px;
+  }
+
+
+  .cosmetic-page-feature {
+    min-height: 570px;
+  }
+
+  .cosmetic-page-feature-content {
+    width: 100%;
+
+    padding:
+      80px 20px;
+  }
+
+  .cosmetic-page-feature-content h2 {
+    font-size:
+      clamp(52px, 13vw, 75px);
+  }
+
+
+  .cosmetic-page-treatments {
+    padding:
+      65px 20px 80px;
+  }
+
+  .cosmetic-page-treatment {
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: auto;
+  }
+
+  .cosmetic-page-treatment-image {
+    min-height: 360px;
+  }
+
+  .cosmetic-page-treatment-content {
+    min-height: 480px;
+
+    padding:
+      45px 20px;
+  }
+
+  .cosmetic-page-treatment-heading h3,
+  .cosmetic-page-treatment-heading h4 {
+    font-size:
+      clamp(40px, 11vw, 60px);
+  }
+
+  .cosmetic-page-treatment-content > p {
+    font-size: 7px;
+  }
+
+  .cosmetic-page-features {
+    grid-template-columns: 1fr;
+  }
+
+
+  .cosmetic-page-process {
+    padding:
+      70px 20px 85px;
+  }
+
+  .cosmetic-page-process-grid {
+    display: block;
+
+    margin-top: 50px;
+  }
+
+  .cosmetic-page-process-title h2 {
+    font-size:
+      clamp(48px, 13vw, 68px);
+  }
+
+  .cosmetic-page-steps {
+    margin-top: 55px;
+  }
+
+
+  .cosmetic-page-cta {
+    min-height: 500px;
+  }
+
+  .cosmetic-page-cta h2 {
+    font-size:
+      clamp(50px, 13vw, 70px);
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .cosmetic-page-hero-content h1 {
+    font-size: 52px;
+  }
+
+  .cosmetic-page-intro-grid h2 {
+    font-size: 43px;
+  }
+
+  .cosmetic-page-feature-content h2 {
+    font-size: 45px;
+  }
+
+  .cosmetic-page-treatment-heading h3,
+  .cosmetic-page-treatment-heading h4 {
+    font-size: 39px;
+  }
+
+  .cosmetic-page-process-title h2 {
+    font-size: 43px;
+  }
+
+  .cosmetic-page-cta h2 {
+    font-size: 43px;
+  }
+
+}

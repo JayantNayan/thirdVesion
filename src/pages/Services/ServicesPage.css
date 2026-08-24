@@ -1,0 +1,835 @@
+/* =====================================================
+   SERVICES PAGE
+   OAK & IVORY — BLACK / WHITE / IVORY
+===================================================== */
+
+.services-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f4f3ef;
+  color: #111;
+}
+
+.services-page *,
+.services-page *::before,
+.services-page *::after {
+  box-sizing: border-box;
+}
+
+.services-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.services-page-hero {
+  position: relative;
+  height: min(78vh, 760px);
+  min-height: 590px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.services-page-hero-image {
+  position: absolute;
+  inset: 0;
+}
+
+.services-page-hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transform: scale(1.01);
+}
+
+.services-page-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.78) 0%,
+      rgba(0, 0, 0, 0.46) 48%,
+      rgba(0, 0, 0, 0.12) 100%
+    );
+}
+
+.services-page-hero-content {
+  position: absolute;
+  left: 6%;
+  bottom: 18%;
+  z-index: 2;
+}
+
+.services-page-kicker {
+  display: block;
+  margin-bottom: 24px;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.services-page-hero-content h1 {
+  margin: 0;
+
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: clamp(62px, 7.8vw, 112px);
+  line-height: 0.86;
+  font-weight: 500;
+  letter-spacing: -0.075em;
+}
+
+.services-page-hero-content h1 span {
+  display: inline-block;
+  margin-left: 11%;
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.services-page-hero-bottom {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 26px;
+  z-index: 3;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px;
+
+  padding-top: 16px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.24);
+
+  color: rgba(255, 255, 255, 0.58);
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.services-page-hero-bottom span:nth-child(2) {
+  justify-self: center;
+}
+
+.services-page-hero-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #fff;
+
+  transition: opacity 0.25s ease;
+}
+
+.services-page-hero-bottom a:hover {
+  opacity: 0.65;
+}
+
+
+/* =====================================================
+   SECTION LABEL
+===================================================== */
+
+.services-page-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding-bottom: 15px;
+
+  border-bottom: 1px solid rgba(17, 17, 17, 0.15);
+
+  color: rgba(17, 17, 17, 0.42);
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.services-page-intro {
+  padding: 35px 5% 92px;
+  background: #f4f3ef;
+}
+
+.services-page-intro-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.15fr)
+    minmax(280px, 0.55fr);
+
+  gap: 8%;
+
+  margin-top: 58px;
+}
+
+.services-page-intro-grid h2 {
+  max-width: 850px;
+  margin: 0;
+
+  font-family: "Poppins", Arial, sans-serif;
+
+  font-size: clamp(52px, 6vw, 88px);
+  line-height: 0.98;
+  font-weight: 500;
+
+  letter-spacing: -0.07em;
+}
+
+.services-page-intro-grid h2 span {
+  display: inline-block;
+
+  margin-left: 10%;
+
+  color: rgba(17, 17, 17, 0.34);
+}
+
+.services-page-intro-copy {
+  max-width: 360px;
+  padding-top: 5px;
+}
+
+.services-page-intro-copy p {
+  margin: 0 0 25px;
+
+  color: rgba(17, 17, 17, 0.57);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.services-page-intro-copy a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding-bottom: 7px;
+
+  border-bottom: 1px solid rgba(17, 17, 17, 0.28);
+
+  color: #111;
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  transition: opacity 0.25s ease;
+}
+
+.services-page-intro-copy a:hover {
+  opacity: 0.55;
+}
+
+
+/* =====================================================
+   TREATMENTS
+===================================================== */
+
+.services-page-treatments {
+  padding: 70px 5% 90px;
+
+  background: #111;
+  color: #fff;
+}
+
+.services-page-treatments .services-page-label {
+  border-color: rgba(255, 255, 255, 0.15);
+
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.services-page-treatment-list {
+  margin-top: 42px;
+}
+
+
+/* =====================================================
+   TREATMENT CARD
+===================================================== */
+
+.services-page-treatment {
+  display: grid;
+
+  grid-template-columns:
+    55px
+    minmax(360px, 0.85fr)
+    minmax(360px, 1fr);
+
+  min-height: 380px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.services-page-treatment:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+/* NUMBER */
+
+.services-page-treatment-number {
+  padding-top: 25px;
+
+  color: rgba(255, 255, 255, 0.34);
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+
+/* =====================================================
+   TREATMENT IMAGE
+===================================================== */
+
+.services-page-treatment-image {
+  position: relative;
+
+  min-height: 380px;
+
+  overflow: hidden;
+
+  background: #222;
+}
+
+.services-page-treatment-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  filter: grayscale(100%);
+
+  transition:
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.5s ease;
+}
+
+.services-page-treatment:hover
+.services-page-treatment-image img {
+  transform: scale(1.045);
+
+  filter: grayscale(80%);
+}
+
+.services-page-treatment-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.03) 0%,
+      rgba(0, 0, 0, 0.08) 45%,
+      rgba(0, 0, 0, 0.34) 100%
+    );
+
+  pointer-events: none;
+}
+
+
+/* =====================================================
+   TREATMENT CONTENT
+===================================================== */
+
+.services-page-treatment-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 48px 8%;
+}
+
+.services-page-treatment-label {
+  display: block;
+
+  margin-bottom: 22px;
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.services-page-treatment-content h3 {
+  max-width: 500px;
+
+  margin: 0;
+
+  font-family: "Poppins", Arial, sans-serif;
+
+  font-size: clamp(42px, 4.5vw, 64px);
+  line-height: 0.9;
+  font-weight: 500;
+
+  letter-spacing: -0.065em;
+}
+
+.services-page-treatment-content p {
+  max-width: 430px;
+
+  margin: 28px 0 0;
+
+  color: rgba(255, 255, 255, 0.54);
+
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+
+/* =====================================================
+   TREATMENT BUTTON
+===================================================== */
+
+.services-page-treatment-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  width: fit-content;
+
+  margin-top: 35px;
+
+  color: rgba(255, 255, 255, 0.82);
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.services-page-treatment-link > span:last-child {
+  width: 34px;
+  height: 34px;
+
+  display: grid;
+  place-items: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  border-radius: 50%;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.services-page-treatment-link:hover
+> span:last-child {
+  background: #fff;
+  color: #111;
+
+  transform: rotate(45deg);
+}
+
+
+/* =====================================================
+   FINAL CTA WITH IMAGE
+===================================================== */
+
+.services-page-cta {
+  position: relative;
+
+  min-height: 460px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 5%;
+
+  overflow: hidden;
+
+  color: #fff;
+
+  text-align: center;
+}
+
+
+/* BACKGROUND IMAGE */
+
+.services-page-cta-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.services-page-cta-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  filter: grayscale(100%);
+
+  transform: scale(1.02);
+}
+
+
+/* DARK OVERLAY */
+
+.services-page-cta-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.76) 0%,
+      rgba(0, 0, 0, 0.52) 50%,
+      rgba(0, 0, 0, 0.76) 100%
+    );
+}
+
+
+/* CTA CONTENT */
+
+.services-page-cta-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 850px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* LABEL */
+
+.services-page-cta-label {
+  margin-bottom: 22px;
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+
+/* HEADING */
+
+.services-page-cta h2 {
+  margin: 0;
+
+  font-family: "Poppins", Arial, sans-serif;
+
+  font-size: clamp(52px, 6.5vw, 88px);
+  line-height: 0.9;
+  font-weight: 500;
+
+  letter-spacing: -0.075em;
+}
+
+.services-page-cta h2 em {
+  font-style: normal;
+
+  color: rgba(255, 255, 255, 0.48);
+}
+
+
+/* DESCRIPTION */
+
+.services-page-cta p {
+  margin: 25px 0 30px;
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+
+/* CTA BUTTON */
+
+.services-page-cta-button {
+  display: inline-flex;
+
+  align-items: center;
+  gap: 12px;
+
+  padding: 7px 8px 7px 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  border-radius: 50px;
+
+  color: #fff;
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+
+  backdrop-filter: blur(6px);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.services-page-cta-icon {
+  width: 34px;
+  height: 34px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #fff;
+  color: #111;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.services-page-cta-button:hover {
+  background: #fff;
+  color: #111;
+}
+
+.services-page-cta-button:hover
+.services-page-cta-icon {
+  background: #111;
+  color: #fff;
+
+  transform: rotate(45deg);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .services-page-treatment {
+    grid-template-columns:
+      45px
+      minmax(300px, 0.9fr)
+      minmax(300px, 1.1fr);
+  }
+
+  .services-page-treatment-content {
+    padding: 42px 7%;
+  }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  /* HERO */
+
+  .services-page-hero {
+    height: 78vh;
+    min-height: 550px;
+  }
+
+  .services-page-hero-content {
+    left: 22px;
+    bottom: 19%;
+  }
+
+  .services-page-kicker {
+    margin-bottom: 18px;
+
+    font-size: 9px;
+  }
+
+  .services-page-hero-content h1 {
+    font-size: clamp(53px, 15vw, 75px);
+  }
+
+  .services-page-hero-bottom {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+
+    grid-template-columns: auto auto;
+
+    gap: 15px;
+
+    font-size: 8px;
+  }
+
+  .services-page-hero-bottom span:nth-child(2) {
+    display: none;
+  }
+
+  .services-page-hero-bottom a {
+    justify-self: end;
+  }
+
+
+  /* INTRO */
+
+  .services-page-intro {
+    padding: 65px 20px 72px;
+  }
+
+  .services-page-label {
+    font-size: 9px;
+  }
+
+  .services-page-intro-grid {
+    display: block;
+
+    margin-top: 45px;
+  }
+
+  .services-page-intro-grid h2 {
+    font-size: clamp(44px, 13vw, 65px);
+  }
+
+  .services-page-intro-copy {
+    width: 80%;
+
+    margin: 38px 0 0 auto;
+  }
+
+  .services-page-intro-copy p {
+    font-size: 14px;
+  }
+
+
+  /* TREATMENTS */
+
+  .services-page-treatments {
+    padding: 60px 20px 72px;
+  }
+
+  .services-page-treatment-list {
+    margin-top: 35px;
+  }
+
+  .services-page-treatment {
+    display: grid;
+
+    grid-template-columns: 38px 1fr;
+
+    min-height: auto;
+  }
+
+  .services-page-treatment-number {
+    padding-top: 18px;
+
+    font-size: 9px;
+  }
+
+  .services-page-treatment-image {
+    min-height: 285px;
+  }
+
+  .services-page-treatment-content {
+    grid-column: 2;
+
+    padding: 32px 0 42px;
+  }
+
+  .services-page-treatment-label {
+    margin-bottom: 17px;
+
+    font-size: 8px;
+  }
+
+  .services-page-treatment-content h3 {
+    font-size: clamp(38px, 11vw, 55px);
+  }
+
+  .services-page-treatment-content p {
+    margin-top: 22px;
+
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .services-page-treatment-link {
+    margin-top: 30px;
+  }
+
+
+  /* CTA */
+
+  .services-page-cta {
+    min-height: 390px;
+
+    padding: 65px 20px;
+  }
+
+  .services-page-cta-label {
+    margin-bottom: 18px;
+
+    font-size: 9px;
+  }
+
+  .services-page-cta h2 {
+    font-size: clamp(43px, 12vw, 62px);
+  }
+
+  .services-page-cta p {
+    margin: 21px 0 27px;
+
+    font-size: 12px;
+  }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .services-page-hero-content h1 {
+    font-size: 52px;
+  }
+
+  .services-page-intro-grid h2 {
+    font-size: 42px;
+  }
+
+  .services-page-treatment-content h3 {
+    font-size: 38px;
+  }
+
+  .services-page-cta h2 {
+    font-size: 44px;
+  }
+}

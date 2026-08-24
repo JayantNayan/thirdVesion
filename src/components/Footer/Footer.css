@@ -1,0 +1,514 @@
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+  width: 100%;
+  background: #111111;
+  color: #f3f0e9;
+  overflow: hidden;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.footer-main {
+  width: 100%;
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 64px 5.5% 58px;
+
+  display: grid;
+
+  grid-template-columns:
+    1.45fr
+    0.65fr
+    0.8fr
+    0.9fr;
+
+  gap: 55px;
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.1);
+}
+
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.footer-brand {
+  max-width: 300px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  margin-bottom: 18px;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 32px;
+
+  line-height: 0.9;
+
+  letter-spacing: -0.06em;
+}
+
+.footer-logo span {
+  margin: 0 1px;
+
+  color:
+    rgba(243, 240, 233, 0.45);
+}
+
+.footer-brand p {
+  max-width: 260px;
+
+  margin: 0;
+
+  color:
+    rgba(243, 240, 233, 0.42);
+
+  font-size: 9px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   BOOK BUTTON
+===================================================== */
+
+.footer-book {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 21px;
+
+  color: #f3f0e9;
+
+  text-decoration: none;
+
+  font-size: 7px;
+
+  font-weight: 500;
+
+  letter-spacing: 0.06em;
+
+  text-transform: uppercase;
+}
+
+.footer-book-icon {
+  width: 28px;
+  height: 28px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.22);
+
+  border-radius: 50%;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-book:hover .footer-book-icon {
+  background: #f3f0e9;
+  color: #111111;
+
+  transform:
+    translate(2px, -2px);
+}
+
+
+/* =====================================================
+   COLUMNS
+===================================================== */
+
+.footer-column {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+}
+
+.footer-column-title {
+  margin-bottom: 17px;
+
+  color:
+    rgba(243, 240, 233, 0.28);
+
+  font-size: 11px;
+
+  letter-spacing: 0.15em;
+
+  text-transform: uppercase;
+}
+
+.footer-column > a {
+  margin-bottom: 10px;
+
+  color:
+    rgba(243, 240, 233, 0.58);
+
+  text-decoration: none;
+
+  font-size: 12px;
+
+  line-height: 1.2;
+
+  transition:
+    color 0.25s ease;
+}
+
+.footer-column > a:hover {
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+.footer-contact-item {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 9px;
+
+  margin-bottom: 13px;
+
+  color:
+    rgba(243, 240, 233, 0.55);
+
+  text-decoration: none;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+
+  transition:
+    color 0.25s ease;
+}
+
+.footer-contact-item svg {
+  flex-shrink: 0;
+
+  margin-top: 1px;
+
+  opacity: 0.45;
+}
+
+.footer-contact-item:hover {
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   LARGE BRAND
+===================================================== */
+
+.footer-big-text {
+  width: 100%;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding:
+    32px 5.5% 25px;
+
+  display: flex;
+
+  align-items: baseline;
+
+  justify-content: center;
+
+  gap: 2.5vw;
+
+  color:
+    rgba(243, 240, 233, 0.92);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(72px, 14vw, 190px);
+
+  font-weight: 400;
+
+  line-height: 0.72;
+
+  letter-spacing: -0.075em;
+
+  white-space: nowrap;
+}
+
+.footer-big-text span:nth-child(2) {
+  color:
+    rgba(243, 240, 233, 0.25);
+
+  font-size: 0.55em;
+}
+
+
+/* =====================================================
+   BOTTOM
+===================================================== */
+
+.footer-bottom {
+  width: 100%;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding:
+    18px 5.5% 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.08);
+
+  color:
+    rgba(243, 240, 233, 0.28);
+
+  font-size: 6px;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.footer-bottom-left {
+  display: flex;
+
+  align-items: center;
+
+  gap: 22px;
+}
+
+.footer-top {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color:
+    rgba(243, 240, 233, 0.55);
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease;
+}
+
+.footer-top:hover {
+  color: #ffffff;
+}
+
+.footer-top-icon {
+  width: 25px;
+  height: 25px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.18);
+
+  border-radius: 50%;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .footer-main {
+    grid-template-columns:
+      1.4fr
+      0.7fr
+      0.8fr;
+
+    gap: 40px;
+
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .footer-contact {
+    grid-column: 3;
+  }
+
+  .footer-big-text {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .footer-bottom {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .footer-main {
+    grid-template-columns:
+      1fr 1fr;
+
+    gap:
+      36px 25px;
+
+    padding:
+      48px 7% 42px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+
+    max-width: 330px;
+  }
+
+  .footer-logo {
+    font-size: 29px;
+  }
+
+  .footer-brand p {
+    font-size: 11px;
+  }
+
+  .footer-column-title {
+    margin-bottom: 14px;
+
+    font-size: 5px;
+  }
+
+  .footer-column > a {
+    margin-bottom: 9px;
+
+    font-size: 7px;
+  }
+
+  .footer-contact {
+    grid-column: auto;
+  }
+
+  .footer-contact-item {
+    font-size: 7px;
+
+    margin-bottom: 11px;
+  }
+
+
+  /* LARGE TEXT */
+
+  .footer-big-text {
+    padding:
+      27px 5% 23px;
+
+    gap: 2vw;
+
+    font-size:
+      clamp(57px, 17vw, 105px);
+  }
+
+
+  /* BOTTOM */
+
+  .footer-bottom {
+    padding:
+      15px 7% 18px;
+
+    font-size: 5px;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .footer-main {
+    padding:
+      43px 6% 36px;
+
+    gap:
+      31px 20px;
+  }
+
+  .footer-logo {
+    font-size: 26px;
+  }
+
+  .footer-brand p {
+    max-width: 270px;
+  }
+
+  .footer-big-text {
+    font-size: 52px;
+
+    padding-top: 25px;
+    padding-bottom: 21px;
+  }
+
+  .footer-bottom {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .footer-bottom-left {
+    gap: 12px;
+  }
+
+  .footer-bottom-left span:nth-child(2) {
+    display: none;
+  }
+
+}

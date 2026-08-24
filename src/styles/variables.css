@@ -1,0 +1,66 @@
+:root {
+  /* =========================================
+     COLORS
+  ========================================= */
+
+  --color-primary: #183c32;
+  --color-primary-dark: #102d26;
+
+  --color-accent: #8b7658;
+
+  --color-background: #f4f2ed;
+  --color-surface: #f7f5f0;
+
+  --color-text: #171717;
+  --color-text-soft: #555550;
+  --color-text-muted: #88857d;
+
+  /* =========================================
+     LAYOUT
+  ========================================= */
+
+  --container-width: 1440px;
+  --container-padding: 28px;
+
+  /* =========================================
+     TYPOGRAPHY
+  ========================================= */
+
+  --font-display:
+    "Cormorant Garamond",
+    Georgia,
+    serif;
+
+  --font-body:
+    "Inter",
+    Arial,
+    sans-serif;
+
+  /* =========================================
+     RADIUS
+  ========================================= */
+
+  --radius-small: 4px;
+  --radius-medium: 12px;
+  --radius-large: 24px;
+
+  /* =========================================
+     SHADOW
+  ========================================= */
+
+  --shadow-soft:
+    0 15px 50px rgba(24, 60, 50, 0.08);
+
+  /* =========================================
+     TRANSITION
+  ========================================= */
+
+  --transition-fast:
+    0.2s ease;
+
+  --transition-normal:
+    0.35s ease;
+
+  --transition-slow:
+    0.6s ease;
+}

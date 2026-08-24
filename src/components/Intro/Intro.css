@@ -1,0 +1,754 @@
+/* =====================================================
+   INTRO
+===================================================== */
+
+.intro {
+  position: relative;
+
+  width: 100%;
+
+  padding: 42px 5.5% 72px;
+
+  overflow: hidden;
+
+  background: #f3f0e9;
+
+  color: #111;
+}
+
+
+/* =====================================================
+   TOP
+===================================================== */
+
+.intro-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid rgba(17, 17, 17, 0.16);
+}
+
+.intro-index {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  color: rgba(17, 17, 17, 0.54);
+
+  font-size: 8px;
+
+  letter-spacing: 0.14em;
+
+  text-transform: uppercase;
+}
+
+.intro-index span:first-child {
+  color: rgba(17, 17, 17, 0.3);
+}
+
+.intro-location {
+  color: rgba(17, 17, 17, 0.38);
+
+  font-size: 7px;
+
+  letter-spacing: 0.13em;
+
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.intro-heading {
+  margin-top: 58px;
+}
+
+.intro-label {
+  display: block;
+
+  margin-bottom: 20px;
+
+  color: rgba(17, 17, 17, 0.42);
+
+  font-size: 8px;
+
+  font-weight: 500;
+
+  letter-spacing: 0.17em;
+
+  text-transform: uppercase;
+}
+
+.intro-heading h2 {
+  max-width: 920px;
+
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size:
+    clamp(62px, 7.5vw, 118px);
+
+  line-height: 0.86;
+
+  font-weight: 500;
+
+  letter-spacing: -0.08em;
+}
+
+.intro-heading h2 em {
+  display: inline-block;
+
+  margin-left: 9%;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 0.96em;
+
+  font-weight: 400;
+
+  font-style: italic;
+
+  letter-spacing: -0.065em;
+}
+
+
+/* =====================================================
+   FEATURE
+===================================================== */
+
+.intro-feature {
+  display: grid;
+
+  grid-template-columns: 57% 1fr;
+
+  align-items: end;
+
+  gap: 6%;
+
+  margin-top: 46px;
+}
+
+
+/* =====================================================
+   IMAGE
+===================================================== */
+
+.intro-image {
+  position: relative;
+
+  height: 390px;
+
+  overflow: hidden;
+}
+
+.intro-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  filter:
+    grayscale(100%)
+    contrast(1.03)
+    brightness(0.9);
+
+  transition:
+    transform 1.1s
+    cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.intro-image:hover img {
+  transform: scale(1.035);
+}
+
+.intro-image-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      transparent 55%,
+      rgba(0, 0, 0, 0.45) 100%
+    );
+}
+
+.intro-image-caption {
+  position: absolute;
+
+  left: 20px;
+  right: 20px;
+  bottom: 17px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  color: rgba(255, 255, 255, 0.76);
+
+  font-size: 7px;
+
+  letter-spacing: 0.13em;
+
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   COPY
+===================================================== */
+
+.intro-copy {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 13px;
+
+  padding-bottom: 3px;
+}
+
+.intro-copy-number {
+  padding-top: 4px;
+
+  color: rgba(17, 17, 17, 0.34);
+
+  font-size: 8px;
+
+  flex-shrink: 0;
+}
+
+.intro-copy-content {
+  max-width: 330px;
+}
+
+.intro-lead {
+  margin: 0;
+
+  color: #181818;
+
+  font-size: 17px;
+
+  line-height: 1.45;
+
+  letter-spacing: -0.025em;
+}
+
+.intro-description {
+  max-width: 285px;
+
+  margin: 18px 0 0;
+
+  color: rgba(17, 17, 17, 0.48);
+
+  font-size: 10px;
+
+  line-height: 1.7;
+}
+
+
+/* Link */
+
+.intro-link {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-top: 24px;
+
+  color: #111;
+
+  text-decoration: none;
+
+  font-size: 8px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.intro-link span {
+  width: 29px;
+  height: 29px;
+
+  display: grid;
+
+  place-items: center;
+
+  border: 1px solid rgba(17, 17, 17, 0.25);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.intro-link:hover span {
+  background: #111;
+
+  color: #fff;
+
+  transform: rotate(45deg);
+}
+
+
+/* =====================================================
+   VALUES
+===================================================== */
+
+.intro-values {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  margin-top: 48px;
+
+  border-top: 1px solid rgba(17, 17, 17, 0.18);
+
+  border-bottom: 1px solid rgba(17, 17, 17, 0.18);
+}
+
+.intro-value {
+  display: grid;
+
+  grid-template-columns: 30px 1fr;
+
+  gap: 10px;
+
+  padding: 20px 24px 21px 0;
+}
+
+.intro-value + .intro-value {
+  padding-left: 24px;
+
+  border-left: 1px solid rgba(17, 17, 17, 0.14);
+}
+
+.intro-value-number {
+  padding-top: 3px;
+
+  color: rgba(17, 17, 17, 0.32);
+
+  font-size: 8px;
+}
+
+.intro-value h3 {
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size: 15px;
+
+  font-weight: 500;
+
+  letter-spacing: -0.035em;
+}
+
+.intro-value p {
+  max-width: 230px;
+
+  margin: 7px 0 0;
+
+  color: rgba(17, 17, 17, 0.46);
+
+  font-size: 9px;
+
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   CLOSING STATEMENT
+===================================================== */
+
+.intro-statement {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+
+  margin-top: 42px;
+
+  padding-left: 31%;
+}
+
+.intro-statement > span {
+  padding-top: 9px;
+
+  color: rgba(17, 17, 17, 0.36);
+
+  font-size: 7px;
+
+  letter-spacing: 0.15em;
+
+  text-transform: uppercase;
+}
+
+.intro-statement p {
+  width: 45%;
+
+  margin: 0;
+
+  font-family:
+    "Poppins",
+    Arial,
+    sans-serif;
+
+  font-size: clamp(27px, 3vw, 42px);
+
+  line-height: 0.96;
+
+  font-weight: 500;
+
+  letter-spacing: -0.06em;
+}
+
+.intro-statement p em {
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-weight: 400;
+
+  font-style: italic;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1050px) {
+
+  .intro {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .intro-heading {
+    margin-top: 50px;
+  }
+
+  .intro-heading h2 {
+    font-size:
+      clamp(55px, 8vw, 94px);
+  }
+
+  .intro-feature {
+    grid-template-columns: 56% 1fr;
+
+    gap: 5%;
+
+    margin-top: 40px;
+  }
+
+  .intro-image {
+    height: 340px;
+  }
+
+  .intro-lead {
+    font-size: 15px;
+  }
+
+  .intro-values {
+    margin-top: 42px;
+  }
+
+  .intro-statement {
+    padding-left: 27%;
+  }
+
+  .intro-statement p {
+    width: 50%;
+  }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .intro {
+    padding:
+      28px 7% 48px;
+  }
+
+
+  /* Top */
+
+  .intro-top {
+    padding-bottom: 15px;
+  }
+
+  .intro-index {
+    gap: 9px;
+
+    font-size: 6px;
+  }
+
+  .intro-location {
+    display: none;
+  }
+
+
+  /* Heading */
+
+  .intro-heading {
+    margin-top: 42px;
+  }
+
+  .intro-label {
+    margin-bottom: 17px;
+
+    font-size: 6px;
+  }
+
+  .intro-heading h2 {
+    font-size:
+      clamp(45px, 12.5vw, 66px);
+
+    line-height: 0.88;
+  }
+
+  .intro-heading h2 em {
+    margin-left: 5%;
+  }
+
+
+  /* Feature */
+
+  .intro-feature {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 25px;
+
+    margin-top: 30px;
+  }
+
+
+  /* Image */
+
+  .intro-image {
+    width: 100%;
+
+    height: 255px;
+  }
+
+  .intro-image-caption {
+    left: 13px;
+    right: 13px;
+    bottom: 12px;
+
+    font-size: 5px;
+  }
+
+
+  /* Copy */
+
+  .intro-copy {
+    gap: 10px;
+
+    padding: 0;
+
+    margin-left: 4%;
+  }
+
+  .intro-copy-number {
+    font-size: 6px;
+  }
+
+  .intro-copy-content {
+    max-width: 92%;
+  }
+
+  .intro-lead {
+    font-size: 13px;
+
+    line-height: 1.5;
+  }
+
+  .intro-description {
+    max-width: 90%;
+
+    margin-top: 12px;
+
+    font-size: 8px;
+
+    line-height: 1.65;
+  }
+
+  .intro-link {
+    margin-top: 19px;
+
+    font-size: 7px;
+  }
+
+  .intro-link span {
+    width: 27px;
+    height: 27px;
+  }
+
+
+  /* Values */
+
+  .intro-values {
+    display: block;
+
+    margin-top: 34px;
+  }
+
+  .intro-value {
+    grid-template-columns: 27px 1fr;
+
+    padding:
+      16px 0;
+  }
+
+  .intro-value + .intro-value {
+    padding-left: 0;
+
+    border-left: 0;
+  }
+
+  .intro-value-number {
+    font-size: 6px;
+  }
+
+  .intro-value h3 {
+    font-size: 14px;
+  }
+
+  .intro-value p {
+    max-width: 85%;
+
+    margin-top: 6px;
+
+    font-size: 8px;
+
+    line-height: 1.55;
+  }
+
+
+  /* Statement */
+
+  .intro-statement {
+    display: block;
+
+    margin-top: 31px;
+
+    padding-left: 0;
+  }
+
+  .intro-statement > span {
+    display: block;
+
+    padding: 0;
+
+    font-size: 6px;
+  }
+
+  .intro-statement p {
+    width: 100%;
+
+    margin-top: 13px;
+
+    font-size: 31px;
+
+    line-height: 0.98;
+  }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .intro {
+    padding-bottom: 42px;
+  }
+
+  .intro-heading h2 {
+    font-size: 42px;
+  }
+
+  .intro-feature {
+    margin-top: 27px;
+
+    gap: 22px;
+  }
+
+  .intro-image {
+    height: 225px;
+  }
+
+  .intro-copy {
+    margin-left: 3%;
+  }
+
+  .intro-lead {
+    font-size: 12px;
+  }
+
+  .intro-description {
+    font-size: 8px;
+  }
+
+  .intro-values {
+    margin-top: 29px;
+  }
+
+  .intro-value {
+    padding: 14px 0;
+  }
+
+  .intro-value h3 {
+    font-size: 13px;
+  }
+
+  .intro-statement {
+    margin-top: 27px;
+  }
+
+  .intro-statement p {
+    font-size: 28px;
+  }
+}
